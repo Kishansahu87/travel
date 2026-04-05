@@ -1,0 +1,63 @@
+/* css/gallery.css */
+
+.gallery-section {
+  background: var(--dark2);
+}
+
+.gallery-masonry {
+  columns: 4;
+  column-gap: 16px;
+}
+
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-item .gallery-hover {
+  position: absolute;
+  inset: 0;
+  background: rgba(201, 168, 76, 0.2);
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+.gallery-item .gallery-hover i {
+  font-size: 2rem;
+  color: #fff;
+}
+.gallery-item:hover .gallery-hover {
+  opacity: 1;
+}
+
+@media (max-width: 1024px) {
+  .gallery-masonry {
+    columns: 3;
+  }
+}
+@media (max-width: 768px) {
+  .gallery-masonry {
+    columns: 2;
+  }
+}
+@media (max-width: 480px) {
+  .gallery-masonry {
+    columns: 1;
+  }
+}

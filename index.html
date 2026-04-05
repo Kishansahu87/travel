@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voyage Luxe — Premium Travel Experience</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/booking.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-icon">✈</span>
+          <span class="logo-text">Voyage <span class="gold">Luxe</span></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#hotels">Hotels</a></li>
+          <li><a href="#adventure">Adventure</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#booking" class="btn-book">Book Now</a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-sub">Discover the World in Style</p>
+        <h1 class="hero-title">
+          Your Dream Journey<br /><span class="gold">Starts Here</span>
+        </h1>
+        <p class="hero-desc">
+          Luxury travel packages, adventure tours, and bespoke experiences
+          crafted just for you.
+        </p>
+        <div class="hero-btns">
+          <a href="#booking" class="btn-primary">Explore Packages</a>
+          <a href="#destinations" class="btn-outline">View Destinations</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="num">50K+</span><span>Happy Travelers</span>
+        </div>
+        <div class="stat">
+          <span class="num">120+</span><span>Destinations</span>
+        </div>
+        <div class="stat">
+          <span class="num">15+</span><span>Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="num">4.9★</span><span>Avg Rating</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING TABS -->
+    <section class="booking-section" id="booking">
+      <div class="booking-container">
+        <div class="booking-tabs">
+          <button class="tab active" data-tab="flights">
+            <i class="fas fa-plane"></i> Flights
+          </button>
+          <button class="tab" data-tab="trains">
+            <i class="fas fa-train"></i> Trains
+          </button>
+          <button class="tab" data-tab="hotels">
+            <i class="fas fa-hotel"></i> Hotels
+          </button>
+          <button class="tab" data-tab="cabs">
+            <i class="fas fa-car"></i> Cabs
+          </button>
+          <button class="tab" data-tab="packages">
+            <i class="fas fa-suitcase"></i> Packages
+          </button>
+          <button class="tab" data-tab="adventure">
+            <i class="fas fa-mountain"></i> Adventure
+          </button>
+          <button class="tab" data-tab="guide">
+            <i class="fas fa-compass"></i> Tour Guide
+          </button>
+        </div>
+
+        <!-- FLIGHTS -->
+        <div class="tab-content active" id="tab-flights">
+          <div class="trip-type">
+            <label><input type="radio" name="trip" checked /> One Way</label>
+            <label><input type="radio" name="trip" /> Round Trip</label>
+            <label><input type="radio" name="trip" /> Multi-City</label>
+          </div>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>From</label><input type="text" placeholder="Delhi (DEL)" />
+            </div>
+            <div class="form-group">
+              <label>To</label><input type="text" placeholder="Mumbai (BOM)" />
+            </div>
+            <div class="form-group">
+              <label>Departure</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Return</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Travelers</label><input type="number" min="1" value="1" />
+            </div>
+            <div class="form-group">
+              <label>Class</label>
+              <select>
+                <option>Economy</option>
+                <option>Premium Economy</option>
+                <option>Business</option>
+                <option>First Class</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-search">
+            <i class="fas fa-search"></i> Search Flights
+          </button>
+        </div>
+
+        <!-- TRAINS -->
+        <div class="tab-content" id="tab-trains">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>From Station</label
+              ><input type="text" placeholder="New Delhi" />
+            </div>
+            <div class="form-group">
+              <label>To Station</label
+              ><input type="text" placeholder="Mumbai CST" />
+            </div>
+            <div class="form-group">
+              <label>Date</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Return Date</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Passengers</label><input type="number" min="1" value="1" />
+            </div>
+            <div class="form-group">
+              <label>Class</label>
+              <select>
+                <option>Sleeper</option>
+                <option>3A</option>
+                <option>2A</option>
+                <option>1A</option>
+                <option>CC</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Quota</label>
+              <select>
+                <option>General</option>
+                <option>Tatkal</option>
+                <option>Premium Tatkal</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-search">
+            <i class="fas fa-search"></i> Search Trains
+          </button>
+        </div>
+
+        <!-- HOTELS -->
+        <div class="tab-content" id="tab-hotels">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>City / Destination</label
+              ><input type="text" placeholder="Goa, Bali, Dubai..." />
+            </div>
+            <div class="form-group">
+              <label>Check In</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Check Out</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Rooms</label><input type="number" min="1" value="1" />
+            </div>
+            <div class="form-group">
+              <label>Guests</label><input type="number" min="1" value="2" />
+            </div>
+            <div class="form-group">
+              <label>Star Rating</label>
+              <select>
+                <option>Any</option>
+                <option>1 Star</option>
+                <option>2 Star</option>
+                <option>3 Star</option>
+                <option>4 Star</option>
+                <option>5 Star</option>
+                <option>Hostel</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-search">
+            <i class="fas fa-search"></i> Search Hotels
+          </button>
+        </div>
+
+        <!-- CABS -->
+        <div class="tab-content" id="tab-cabs">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Pickup Location</label
+              ><input type="text" placeholder="Enter pickup address" />
+            </div>
+            <div class="form-group">
+              <label>Drop Location</label
+              ><input type="text" placeholder="Enter drop address" />
+            </div>
+            <div class="form-group">
+              <label>Date & Time</label><input type="datetime-local" />
+            </div>
+            <div class="form-group">
+              <label>Cab Type</label>
+              <select>
+                <option>Mini</option>
+                <option>Sedan</option>
+                <option>SUV</option>
+                <option>Innova</option>
+                <option>Tempo Traveller</option>
+                <option>Luxury</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Trip Type</label>
+              <select>
+                <option>Airport Transfer</option>
+                <option>Outstation</option>
+                <option>Hourly Rental</option>
+                <option>Local</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-search">
+            <i class="fas fa-search"></i> Book Cab
+          </button>
+        </div>
+
+        <!-- PACKAGES -->
+        <div class="tab-content" id="tab-packages">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Destination</label
+              ><input type="text" placeholder="Maldives, Europe, Thailand..." />
+            </div>
+            <div class="form-group">
+              <label>Travel Date</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Duration</label
+              ><select>
+                <option>3N/4D</option>
+                <option>5N/6D</option>
+                <option>7N/8D</option>
+                <option>10N/11D</option>
+                <option>15N/16D</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Travelers</label><input type="number" min="1" value="2" />
+            </div>
+            <div class="form-group">
+              <label>Package Type</label>
+              <select>
+                <option>Domestic</option>
+                <option>International</option>
+                <option>Honeymoon</option>
+                <option>Group Tour</option>
+                <option>Family</option>
+                <option>Budget</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-search">
+            <i class="fas fa-search"></i> Search Packages
+          </button>
+        </div>
+
+        <!-- ADVENTURE -->
+        <div class="tab-content" id="tab-adventure">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Activity</label
+              ><select>
+                <option>Skydiving</option>
+                <option>Scuba Diving</option>
+                <option>Paragliding</option>
+                <option>River Rafting</option>
+                <option>Trekking</option>
+                <option>Bungee Jumping</option>
+                <option>Surfing</option>
+                <option>Rock Climbing</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Location</label
+              ><input type="text" placeholder="Rishikesh, Goa, Manali..." />
+            </div>
+            <div class="form-group">
+              <label>Date</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Participants</label
+              ><input type="number" min="1" value="1" />
+            </div>
+            <div class="form-group">
+              <label>Difficulty</label>
+              <select>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+                <option>Expert</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn-search">
+            <i class="fas fa-search"></i> Book Adventure
+          </button>
+        </div>
+
+        <!-- TOUR GUIDE -->
+        <div class="tab-content" id="tab-guide">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Destination</label
+              ><input type="text" placeholder="Where do you need a guide?" />
+            </div>
+            <div class="form-group">
+              <label>Date</label><input type="date" />
+            </div>
+            <div class="form-group">
+              <label>Duration</label
+              ><select>
+                <option>Half Day</option>
+                <option>Full Day</option>
+                <option>2 Days</option>
+                <option>3-5 Days</option>
+                <option>Week+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Language</label
+              ><select>
+                <option>English</option>
+                <option>Hindi</option>
+                <option>French</option>
+                <option>Spanish</option>
+                <option>Japanese</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Group Size</label><input type="number" min="1" value="2" />
+            </div>
+          </div>
+          <button class="btn-search">
+            <i class="fas fa-compass"></i> Find Guide
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services-section">
+      <div class="container">
+        <h2 class="section-title">
+          Everything You Need to <span class="gold">Travel Smart</span>
+        </h2>
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="destinations-section" id="destinations">
+      <div class="container">
+        <h2 class="section-title">
+          Popular <span class="gold">Destinations</span>
+        </h2>
+        <div class="destinations-grid" id="destinations-grid"></div>
+      </div>
+    </section>
+
+    <!-- HOTELS -->
+    <section class="hotels-section" id="hotels">
+      <div class="container">
+        <h2 class="section-title">Top <span class="gold">Hotels</span></h2>
+        <div class="hotels-grid" id="hotels-grid"></div>
+      </div>
+    </section>
+
+    <!-- ADVENTURE -->
+    <section class="adventure-section" id="adventure">
+      <div class="container">
+        <h2 class="section-title">
+          Thrilling <span class="gold">Adventures</span>
+        </h2>
+        <div class="adventure-grid" id="adventure-grid"></div>
+      </div>
+    </section>
+
+    <!-- BARS & NIGHTLIFE -->
+    <section class="bars-section" id="bars">
+      <div class="container">
+        <h2 class="section-title">
+          Bars & <span class="gold">Nightlife</span>
+        </h2>
+        <div class="bars-grid" id="bars-grid"></div>
+      </div>
+    </section>
+
+    <!-- TOUR PACKAGES -->
+    <section class="packages-section" id="packages">
+      <div class="container">
+        <h2 class="section-title">Tour <span class="gold">Packages</span></h2>
+        <div class="packages-grid" id="packages-grid"></div>
+      </div>
+    </section>
+
+    <!-- TOUR GUIDES -->
+    <section class="guides-section">
+      <div class="container">
+        <h2 class="section-title">
+          Expert <span class="gold">Tour Guides</span>
+        </h2>
+        <div class="guides-grid" id="guides-grid"></div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <h2 class="section-title">Travel <span class="gold">Gallery</span></h2>
+        <div class="gallery-masonry" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+      <div class="container">
+        <h2 class="section-title">
+          What Our <span class="gold">Travelers Say</span>
+        </h2>
+        <div class="testimonials-grid" id="testimonials-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In <span class="gold">Touch</span></h2>
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <h3>Ready to Start Your Journey?</h3>
+            <p>
+              Our travel experts are available 24/7 to help you plan the perfect
+              trip.
+            </p>
+            <div class="info-item">
+              <i class="fas fa-phone"></i><span>+91 98765 43210</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-envelope"></i><span>hello@voyageluxe.in</span>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt"></i
+              ><span>Connaught Place, New Delhi</span>
+            </div>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <form class="contact-form" onsubmit="return false;">
+            <div class="form-row">
+              <input type="text" placeholder="Your Name" />
+              <input type="email" placeholder="Email Address" />
+            </div>
+            <div class="form-row">
+              <input type="tel" placeholder="Phone Number" />
+              <input type="text" placeholder="Destination" />
+            </div>
+            <input type="text" placeholder="Travel Date" class="full" />
+            <textarea
+              placeholder="Tell us about your dream trip..."
+              rows="4"
+            ></textarea>
+            <button type="submit" class="btn-primary">
+              Send Enquiry <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon">✈</span
+            ><span class="logo-text"
+              >Voyage <span class="gold">Luxe</span></span
+            >
+          </div>
+          <p>
+            Your trusted travel partner for unforgettable experiences across the
+            globe.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#hotels">Hotels</a></li>
+            <li><a href="#adventure">Adventure</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Flight Booking</a></li>
+            <li><a href="#">Train Tickets</a></li>
+            <li><a href="#">Cab Rental</a></li>
+            <li><a href="#">Tour Guides</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Voyage Luxe. All rights reserved. Made with ❤️ in India</p>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/navbar.js"></script>
+  </body>
+</html>
